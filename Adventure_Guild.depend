@@ -1,0 +1,13 @@
+# depslib dependency file v1.0
+1798352794 source:c:\users\reidimtahu\documents\file kampus\adventure_guild\guild.cpp
+	"guild.h"
+	<iostream>
+
+1798352855 c:\users\reidimtahu\documents\file kampus\adventure_guild\guild.h
+	<iostream>
+	<string>
+
+1798350076 source:c:\users\reidimtahu\documents\file kampus\adventure_guild\main.cpp
+	"guild.h"
+	<iostream>
+
